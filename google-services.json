@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "512480508684",
+    "project_id": "task-remainder-3fc04",
+    "storage_bucket": "task-remainder-3fc04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512480508684:android:5d9b45098e72e9359fa729",
+        "android_client_info": {
+          "package_name": "task.remainder"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXvcYH9CSLkT5Lauyc2VbaLmfNq1oqcfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

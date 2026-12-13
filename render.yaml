@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: tasktrack
+    runtime: python
+    plan: 0.5c-512mb
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /login
+    disk:
+      name: tasktrack-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.14.10
+      - key: FLASK_SECRET_KEY
+        generateValue: true
+      - key: TASKTRACK_DATABASE_PATH
+        value: /var/data/todo.db
+      - key: TASKTRACK_DEMO_MODE
+        value: "true"
